@@ -28,7 +28,7 @@ English: Unlike traditional GitHub repositories that rely solely on mathematical
 3. 《2D与3D》 (2D & 3D Architectures)
    聚焦于具体落地的工程构想，如 2D 桌宠交互逻辑、3D 智驾安全系统等产品架构。
 4. 《草台班子定律》 (The Laws of the Amateur Troupe)
-   包含傻逼恒等式、知音等式、装修理论、以及对抗虚无主义的缓和办法等极其硬核的生存防身术。
+   包含知音等式、装修理论、以及对抗虚无主义的缓和办法等极其硬核的生存防身术。
 
 🛡️ 运行规则 (Rules of Engagement)
 · 不证伪原则：所有长文推演均为个人“思想实验（Sandbox）”，不代表绝对真理。欢迎用逻辑来拆解，拒绝无脑谩骂。
